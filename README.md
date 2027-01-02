@@ -1,79 +1,32 @@
-## Hi there 👋
+# Muhammed Said Öztürk
 
-<h1 align="center">Hi there 👋, I'm Said</h1>
-<h3 align="center">Computer Engineering Student | AI & Mobile Developer | Vision-Driven</h3>
+Computer engineering student in Denizli, Türkiye. I build mobile and full-stack products, and computer vision projects that run in real time.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="250" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/ozturk-said/) · [Email](mailto:saidmanisa6@gmail.com)
 
----
+## What I work on
 
-### 🚀 About Me
+- **Mobile and full-stack:** Flutter apps with TypeScript, Next.js and Firebase back ends. Most of this work is in private repositories.
+- **Computer vision:** object detection and tracking, hand tracking, and connecting both to hardware.
+- **Languages and parsing:** small language tooling in C.
 
-🎓 I’m a Computer Engineering student who is passionate about:
-- 🤖 Artificial Intelligence  
-- 📱 Mobile Application Development  
-- 📷 Image Processing (my main focus)
+## Selected projects
 
-I'm particularly interested in combining these domains to build innovative, real-time systems that work seamlessly on mobile platforms.
+| Project | What it does | Built with |
+|---|---|---|
+| [Gesture control for ESP32](https://github.com/saidoztrk/Electronic_device_control_-via_-image_-processing) | Counts raised fingers from a webcam and sends the matching command to an ESP32 over Wi-Fi | Python, MediaPipe, OpenCV, C++ |
+| [Toll Calculator](https://github.com/saidoztrk/Toll_Calculator) | Detects and tracks vehicles in a video stream and charges each one by class | Python, YOLOv8, SORT |
+| [interBank](https://github.com/saidoztrk/interBank) | Mobile banking client with a chat assistant (team project) | Flutter, Dart |
+| [CizimDili parser](https://github.com/saidoztrk/PARSER) | Lexer and grammar for a small drawing language with Turkish keywords | C, Flex, Bison |
+| [Vampire](https://github.com/saidoztrk/Vampire) | Top-down survival shooter (team project) | Python, Pygame |
 
----
+## Tools
 
-### 🧠 Vision
-
-> “I aim to develop artificial intelligence and image processing systems that run in real time, and transform them into mobile applications with practical real-world impact.”
-
----
-
-### 🛠️ Tech Stack
-
-**Languages & Frameworks**  
-<p>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-</p>
-
-**AI & Vision Tools**  
-<p>
-  <img src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-YOLO-black?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
-
-**Database & Tools**  
-<p>
-  <img src="https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
----
-
----
-
-### 🤝 Professional Network
+**Languages:** Python, TypeScript, Dart, C, C++, C#, Java  
+**Apps and back end:** Flutter, Next.js, Node.js, Firebase, SQL Server  
+**Vision:** OpenCV, MediaPipe, YOLO, PyTorch  
+**Hardware:** ESP32
 
 <p align="center">
-  <a href="https://github.com/saidoztrk">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/ozturk-said/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:saidmanisa6@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
----
-
-💡 _"Advancing the frontiers of artificial intelligence through innovative engineering"_
-
-<p align="center">
-  <img src="https://github.com/saidoztrk/saidoztrk/blob/output/github-contribution-grid-snake.gif" alt="snake gif" />
+  <img src="https://raw.githubusercontent.com/saidoztrk/saidoztrk/output/github-contribution-grid-snake.svg" alt="Animation of my GitHub contribution graph" />
 </p>
