@@ -14,6 +14,7 @@ Computer engineering student in Denizli, Türkiye. I build mobile and full-stack
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Caretta ID](https://github.com/saidoztrk/caretta-id) | Recognises individual sea turtles from the scale pattern on their heads | Python, PyTorch, YOLOv8, Flask |
 | [Gesture control for ESP32](https://github.com/saidoztrk/Electronic_device_control_-via_-image_-processing) | Counts raised fingers from a webcam and sends the matching command to an ESP32 over Wi-Fi | Python, MediaPipe, OpenCV, C++ |
 | [Toll Calculator](https://github.com/saidoztrk/Toll_Calculator) | Detects and tracks vehicles in a video stream and charges each one by class | Python, YOLOv8, SORT |
 | [interBank](https://github.com/saidoztrk/interBank) | Mobile banking client with a chat assistant (team project) | Flutter, Dart |
